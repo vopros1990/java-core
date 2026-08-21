@@ -10,7 +10,9 @@ public interface UndoableStringBuilder {
 
     int length();
 
-    static UndoableStringBuilder empty() {
+    String build();
+
+    static UndoableStringBuilder of() {
 
         return new UndoableStringBuilderImpl();
 
@@ -21,5 +23,5 @@ public interface UndoableStringBuilder {
         return new UndoableStringBuilderImpl(str);
 
     }
-    
+
 }
