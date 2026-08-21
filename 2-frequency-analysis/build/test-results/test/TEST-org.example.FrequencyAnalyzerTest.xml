@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.FrequencyAnalyzerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-08-21T11:44:25" hostname="MacBook-Pro-Daniil.local" time="0.019">
+  <properties/>
+  <testcase name="givenArrayOfObjects_whenBuildFrequencyMap_thenReturnCorrectMap()" classname="org.example.FrequencyAnalyzerTest" time="0.019"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
